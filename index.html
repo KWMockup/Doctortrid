@@ -1,0 +1,1914 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOCTORTRID — หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง | Board Certified Plastic Surgeon</title>
+  <meta name="description" content="DOCTORTRID หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง โดย นพ.ธฤต ลั่นซ้าย (Board Certified Plastic Surgeon, Thailand) เสริมจมูก ตาสองชั้น กล้ามเนื้อตาอ่อนแรง ดึงหน้า SMAS เสริมหน้าอก มาตรฐานโรงพยาบาลชั้นนำ" />
+
+  <!-- Google Fonts: Inter + Noto Sans Thai + Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans Thai"', 'system-ui', 'sans-serif'],
+            heading: ['Prompt', 'Inter', '"Noto Sans Thai"', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#1B2A4A',
+              dark: '#121E36',
+              light: '#293D66',
+              soft: '#EEF2F8',
+            },
+            medteal: {
+              DEFAULT: '#268989',
+              dark: '#1E7070',
+              light: '#34A3A3',
+              soft: '#EBF5F5',
+            },
+            slatebg: '#F4F7F9',
+          },
+          boxShadow: {
+            hospital: '0 10px 30px -10px rgba(27, 42, 74, 0.08)',
+            card: '0 4px 20px -4px rgba(27, 42, 74, 0.07)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+      color: #1B2A4A;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: 'Prompt', 'Inter', 'Noto Sans Thai', sans-serif;
+    }
+
+    .hero-ivory-gradient {
+      background: linear-gradient(135deg, #FAF8F5 0%, #F1EDE6 100%);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.3s ease-out forwards;
+    }
+
+    /* Custom Toggle Switch */
+    .toggle-checkbox:checked + .toggle-track {
+      background-color: #268989;
+    }
+    .toggle-checkbox:checked + .toggle-track .toggle-thumb {
+      transform: translateX(1.25rem);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-medteal-soft selection:text-navy">
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 1: FRONT-END LEADING PRIVATE HOSPITAL WEBSITE                      -->
+  <!-- ======================================================================= -->
+  <div id="frontend-view" class="min-h-screen flex flex-col bg-white pb-20 md:pb-0">
+
+    <!-- 1. STICKY TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 lg:h-20 gap-3">
+
+          <!-- Left: Hospital Brand Logo -->
+          <a href="#hero" class="flex items-center gap-2.5 shrink-0 group">
+            <span class="w-8 h-8 rounded-lg bg-medteal-soft border border-medteal/20 flex items-center justify-center text-medteal shrink-0">
+              <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M12 8v6M9 11h6"/>
+              </svg>
+            </span>
+            <span class="text-xl sm:text-2xl font-extrabold tracking-tight leading-none font-sans">
+              <span class="text-navy">DOCTOR</span><span class="text-medteal">TRID</span>
+            </span>
+          </a>
+
+          <!-- Center: Desktop Navigation Links -->
+          <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-navy/80">
+            <a href="#hero" class="text-medteal font-semibold transition-colors">หน้าแรก</a>
+            <a href="#procedures" class="hover:text-medteal transition-colors">หัตถการ</a>
+            <a href="#reviews" class="hover:text-medteal transition-colors">รีวิวเคสจริง</a>
+            <a href="#about" class="hover:text-medteal transition-colors">ประวัติแพทย์</a>
+            <a href="#articles" class="hover:text-medteal transition-colors">บทความ</a>
+            <a href="#booking" class="hover:text-medteal transition-colors">ติดต่อ</a>
+          </nav>
+
+          <!-- Right: LINE CTA + Admin Toggle -->
+          <div class="flex items-center gap-2 sm:gap-2.5">
+            <!-- Admin Panel Toggle Button -->
+            <button
+              type="button"
+              onclick="switchView('admin')"
+              class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-lg border border-navy/25 text-navy hover:bg-navy hover:text-white text-xs sm:text-sm font-semibold transition-all"
+              title="เปิดระบบหลังบ้านคลินิก (Demo Mode)"
+            >
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              <span class="hidden sm:inline">ระบบหลังบ้าน (Admin)</span>
+              <span class="sm:hidden">Admin</span>
+              <span id="nav-pending-badge" class="inline-flex items-center justify-center min-w-[1.2rem] h-4.5 px-1.5 text-[10px] font-bold rounded-full bg-medteal text-white">0</span>
+            </button>
+
+            <!-- Prominent Medical Teal LINE Button -->
+            <a
+              id="nav-line-btn"
+              href="https://lin.ee/YXIqx0o"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-xs lg:text-sm font-semibold shadow-sm transition-all"
+            >
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+              </svg>
+              <span id="nav-line-text">LINE: @DOCTORTRID</span>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button
+              type="button"
+              onclick="toggleMobileMenu()"
+              class="lg:hidden p-2 rounded-lg border border-slate-200 text-navy hover:bg-slate-50"
+              aria-label="เปิดเมนูนำทาง"
+            >
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-nav" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1 shadow-lg">
+        <a href="#hero" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-semibold text-medteal bg-medteal-soft/50">หน้าแรก</a>
+        <a href="#procedures" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-slate-50">หัตถการศัลยกรรม</a>
+        <a href="#reviews" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-slate-50">รีวิวเคสจริง</a>
+        <a href="#about" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-slate-50">ประวัติแพทย์</a>
+        <a href="#articles" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-slate-50">บทความความรู้</a>
+        <a href="#booking" onclick="toggleMobileMenu(false)" class="block px-3 py-2 rounded-lg text-sm font-medium text-navy hover:bg-slate-50">ติดต่อ / นัดคิว</a>
+      </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Warm Ivory Gradient • Leading Hospital Editorial Split) -->
+    <section id="hero" class="hero-ivory-gradient relative overflow-hidden border-b border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Authoritative Medical Copy -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-medteal/25 shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-medteal"></span>
+              <span class="text-xs font-semibold text-navy tracking-wide">
+                Board Certified Plastic Surgeon • วุฒิบัตรศัลยศาสตร์ตกแต่ง
+              </span>
+            </div>
+
+            <div class="space-y-2.5">
+              <h1 id="hero-headline" class="text-3xl sm:text-4xl lg:text-[2.75rem] font-bold text-navy leading-[1.2] tracking-tight">
+                หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง
+              </h1>
+              <p id="hero-subtitle" class="text-base sm:text-lg font-medium text-navy/80">
+                Board certified Plastic surgeon, Thailand • นพ.ธฤต ลั่นซ้าย
+              </p>
+            </div>
+
+            <p id="hero-copy" class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
+              ก่อนผ่าตัดทุกราย หมอจะตรวจ ให้คำปรึกษา และร่วมกันวางแผนการผ่าตัดกับคนไข้โดยตรง เพื่อผลลัพธ์ที่สวยงาม เป็นธรรมชาติ และปลอดภัยสูงสุดตามมาตรฐานการแพทย์
+            </p>
+
+            <!-- Two Signature Hospital CTA Buttons -->
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a
+                href="#booking"
+                class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white font-semibold text-sm sm:text-base shadow-md transition-all"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+                </svg>
+                <span>ปรึกษาเบื้องต้น / นัดคิว</span>
+              </a>
+              <a
+                href="#reviews"
+                class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-lg bg-navy hover:bg-navy-dark text-white font-semibold text-sm sm:text-base shadow-md transition-all"
+              >
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/>
+                </svg>
+                <span>ดูรีวิวศัลยกรรม</span>
+              </a>
+            </div>
+
+            <!-- Subtle Hospital Quick-Trust Strip -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 text-xs sm:text-sm text-navy/75 font-medium">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                ปรึกษาเบื้องต้นฟรี
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                ผ่าตัดใหญ่ใน รพ.เอกชน
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-medteal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                ซิลิโคนแท้ผ่าน อย. อเมริกา/ไทย
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Hospital-Grade Framed Portrait Container -->
+          <div class="lg:col-span-5">
+            <div class="relative">
+              <div id="hero-portrait-frame" class="relative rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-hospital aspect-[4/4.2] flex items-center justify-center">
+                <!-- Dynamically rendered by renderFrontEnd() -->
+              </div>
+
+              <!-- Floating Subtle Trust Badge -->
+              <div class="absolute -bottom-4 left-4 right-4 sm:left-6 sm:right-6 bg-white rounded-xl border border-slate-200/90 px-4 py-3 shadow-hospital flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-9 h-9 rounded-lg bg-medteal-soft text-medteal flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/>
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <p class="text-xs sm:text-sm font-bold text-navy truncate">ตรวจและวางแผนโดยแพทย์ทุกเคส</p>
+                    <p class="text-[11px] text-slate-500 truncate">นพ.ธฤต ลั่นซ้าย • ศัลยกรรมตกแต่ง กาญจนบุรี</p>
+                  </div>
+                </div>
+                <span class="hidden sm:inline-block px-2.5 py-1 rounded-md bg-navy text-white text-[10px] font-bold tracking-wider shrink-0">100% MD</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SIGNATURE 5 NUMBERED PROCEDURE CARDS SECTION (Exact Mockup_web.jpg Layout) -->
+    <section id="procedures" class="py-14 sm:py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs font-bold tracking-[0.2em] uppercase text-medteal mb-1.5">CENTER OF PLASTIC SURGERY</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-navy">หัตถการศัลยกรรมตกแต่ง 5 หมวดหลัก</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500">คลิกที่การ์ดเพื่อดูรายละเอียดเทคนิค การพักฟื้น และการเตรียมตัว</p>
+        </div>
+
+        <!-- 5-Column Responsive Grid -->
+        <div id="procedures-5-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
+          <!-- Rendered dynamically from localStorage -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BEFORE & AFTER GALLERY SECTION -->
+    <section id="reviews" class="py-16 sm:py-20 bg-slatebg border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+          <div>
+            <p class="text-xs font-bold tracking-[0.2em] uppercase text-medteal mb-1.5">BEFORE &amp; AFTER GALLERY</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-navy">รีวิวศัลยกรรมจากเคสจริง</h2>
+            <p class="text-sm text-slate-600 mt-1.5">คัดสรรผลงานเคสจริงที่ตรวจประเมินและผ่าตัดโดย นพ.ธฤต ลั่นซ้าย (อัปเดตและเพิ่มเคสใหม่ได้จากระบบหลังบ้าน)</p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div id="review-filter-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- 3-Column Reviews Grid -->
+        <div id="reviews-gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Rendered dynamically -->
+        </div>
+
+        <p class="text-center text-xs text-slate-500 mt-8">
+          * ผลลัพธ์การผ่าตัดขึ้นอยู่กับโครงสร้างร่างกายและเนื้อเยื่อเดิมของแต่ละบุคคล แนะนำให้เข้าตรวจประเมินกับแพทย์เฉพาะทางก่อนตัดสินใจ
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT DOCTOR & HOSPITAL SAFETY STANDARDS SECTION -->
+    <section id="about" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left: Doctor Credentials -->
+          <div class="lg:col-span-5 bg-navy text-white rounded-2xl p-6 sm:p-8 shadow-hospital relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-medteal/20 rounded-full blur-2xl -mr-10 -mt-10 pointer-events-none"></div>
+            <div class="relative space-y-4">
+              <span class="inline-block px-3 py-1 rounded-md bg-medteal/25 border border-medteal/40 text-teal-200 text-xs font-semibold tracking-wider uppercase">
+                BOARD CERTIFIED SURGEON
+              </span>
+              <div>
+                <h2 id="about-doctor-name" class="text-2xl sm:text-3xl font-bold">นพ.ธฤต ลั่นซ้าย</h2>
+                <p class="text-sm text-teal-300 font-medium mt-1">แพทย์เฉพาะทางศัลยกรรมตกแต่ง (Board Certified Plastic Surgeon, Thailand)</p>
+              </div>
+              <p class="text-sm text-slate-200/90 leading-relaxed">
+                ให้ความสำคัญกับมาตรฐานความปลอดภัยระดับโรงพยาบาลชั้นนำ การวางแผนที่ตรงไปตรงมาตามโครงสร้างกายวิภาคจริงของคนไข้ ไม่เร่งรีบ และดูแลติดตามอาการหลังผ่าตัดอย่างใกล้ชิดจนเข้าที่
+              </p>
+              <div class="pt-3 border-t border-white/15 space-y-2.5 text-sm text-slate-100">
+                <div class="flex items-center gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-medteal text-white flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
+                  <span>วุฒิบัตรแพทย์เฉพาะทางสาขาศัลยกรรมตกแต่ง ประเทศไทย</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-medteal text-white flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
+                  <span>เชี่ยวชาญโครงสร้างจมูก ตาสองชั้น ดึงหน้า SMAS และหน้าอก</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-medteal text-white flex items-center justify-center shrink-0 text-xs font-bold">✓</span>
+                  <span>คลินิกศัลยกรรมตกแต่ง DOCTORTRID จังหวัดกาญจนบุรี</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: 4 Medical Trust Pillars -->
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <p class="text-xs font-bold tracking-[0.2em] uppercase text-medteal mb-1.5">HOSPITAL SAFETY STANDARDS</p>
+              <h3 class="text-2xl sm:text-3xl font-bold text-navy">ประวัติแพทย์และมาตรฐานความปลอดภัย</h3>
+              <p class="text-sm text-slate-600 mt-1.5">ยึดมั่นในมาตรฐานทางการแพทย์ทุกขั้นตอน เพื่อให้คนไข้ได้รับความมั่นใจสูงสุดทั้งก่อน ระหว่าง และหลังการผ่าตัด</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-slatebg rounded-xl border border-slate-200/80 p-5 border-t-4 border-t-medteal">
+                <div class="flex items-center gap-3 mb-2.5">
+                  <span class="w-9 h-9 rounded-lg bg-white text-medteal shadow-sm flex items-center justify-center font-bold text-sm">01</span>
+                  <h4 class="font-bold text-navy text-sm sm:text-base">แพทย์เฉพาะทาง Board Certified</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  ผ่าตัดโดย นพ.ธฤต ลั่นซ้าย แพทย์เฉพาะทางศัลยกรรมตกแต่งโดยตรง ตรวจสอบรายชื่อได้จากแพทยสภาและสมาคมศัลยแพทย์ตกแต่งฯ
+                </p>
+              </div>
+
+              <div class="bg-slatebg rounded-xl border border-slate-200/80 p-5 border-t-4 border-t-navy">
+                <div class="flex items-center gap-3 mb-2.5">
+                  <span class="w-9 h-9 rounded-lg bg-white text-navy shadow-sm flex items-center justify-center font-bold text-sm">02</span>
+                  <h4 class="font-bold text-navy text-sm sm:text-base">ตรวจประเมินเฉพาะบุคคลทุกเคส</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  วิเคราะห์โครงสร้างกระดูกและเนื้อเยื่อเดิมอย่างละเอียด ร่วมกันวางแผนและแจ้งข้อดี-ข้อจำกัดชัดเจน ไม่มีค่าใช้จ่ายในการปรึกษาเบื้องต้น
+                </p>
+              </div>
+
+              <div class="bg-slatebg rounded-xl border border-slate-200/80 p-5 border-t-4 border-t-navy">
+                <div class="flex items-center gap-3 mb-2.5">
+                  <span class="w-9 h-9 rounded-lg bg-white text-navy shadow-sm flex items-center justify-center font-bold text-sm">03</span>
+                  <h4 class="font-bold text-navy text-sm sm:text-base">ห้องผ่าตัด รพ.เอกชน &amp; วิสัญญีแพทย์</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  หัตถการใหญ่ (เสริมหน้าอก ดึงหน้า SMAS เสริมจมูก Open) ผ่าตัดในห้องผ่าตัดโรงพยาบาลเอกชนมาตรฐานสากล พร้อมทีมวิสัญญีแพทย์ดูแลใกล้ชิด
+                </p>
+              </div>
+
+              <div class="bg-slatebg rounded-xl border border-slate-200/80 p-5 border-t-4 border-t-medteal">
+                <div class="flex items-center gap-3 mb-2.5">
+                  <span class="w-9 h-9 rounded-lg bg-white text-medteal shadow-sm flex items-center justify-center font-bold text-sm">04</span>
+                  <h4 class="font-bold text-navy text-sm sm:text-base">ซิลิโคนแท้ผ่าน อย. อเมริกาและไทย</h4>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  เลือกใช้ซิลิโคนมาตรฐานสากลที่ตรวจสอบหมายเลขซีเรียลได้ทุกกล่อง อาทิ Motiva, Mentor, Allergan พร้อมนัดติดตามผลต่อเนื่อง 1 สัปดาห์ – 6 เดือน
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MEDICAL KNOWLEDGE & SEO ARTICLES SECTION -->
+    <section id="articles" class="py-16 sm:py-20 bg-slatebg border-y border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
+          <div>
+            <p class="text-xs font-bold tracking-[0.2em] uppercase text-medteal mb-1.5">MEDICAL KNOWLEDGE &amp; SEO</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-navy">บทความน่าอ่านจากหมอทริด</h2>
+            <p class="text-sm text-slate-600 mt-1">สาระความรู้ทางการแพทย์เพื่อการเตรียมตัวและดูแลหลังผ่าตัดอย่างถูกต้อง</p>
+          </div>
+          <a href="#booking" class="text-xs sm:text-sm font-semibold text-medteal hover:text-medteal-dark transition-colors">
+            มีคำถามเฉพาะเคส? นัดปรึกษาแพทย์ &rarr;
+          </a>
+        </div>
+
+        <!-- 4-Card Grid -->
+        <div id="articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. ONLINE CONSULTATION BOOKING SECTION -->
+    <section id="booking" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left: Contact Details & Official Channels -->
+          <div class="lg:col-span-5 space-y-5">
+            <div>
+              <p class="text-xs font-bold tracking-[0.2em] uppercase text-medteal mb-1.5">CONSULTATION &amp; APPOINTMENT</p>
+              <h2 class="text-2xl sm:text-3xl font-bold text-navy">นัดปรึกษาแพทย์เบื้องต้น</h2>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                กรอกข้อมูลนัดคิวผ่านระบบออนไลน์ด้านข้างเพื่อให้ทีมงานติดต่อกลับยืนยันวันเวลา หรือทัก LINE Official เพื่อส่งภาพประเมินเบื้องต้นกับคุณหมอได้ทันที
+              </p>
+            </div>
+
+            <div class="space-y-3">
+              <a id="contact-line-link" href="https://lin.ee/YXIqx0o" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-xl bg-medteal-soft border border-medteal/25 hover:bg-medteal hover:text-white transition-all group">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-lg bg-medteal group-hover:bg-white text-white group-hover:text-medteal flex items-center justify-center font-bold text-xs transition-colors">LINE</span>
+                  <div>
+                    <p class="text-xs text-slate-500 group-hover:text-teal-100">LINE Official Account</p>
+                    <p id="contact-line-id" class="text-base font-bold text-navy group-hover:text-white">@DOCTORTRID</p>
+                  </div>
+                </div>
+                <span class="text-xs font-semibold px-3 py-1 rounded-md bg-white text-medteal">ทักแชท &rarr;</span>
+              </a>
+
+              <a id="contact-phone-link" href="tel:0910746430" class="flex items-center justify-between p-4 rounded-xl bg-slatebg border border-slate-200 hover:border-navy/40 transition-all">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-lg bg-navy text-white flex items-center justify-center">
+                    <svg class="w-4.5 h-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-xs text-slate-500">โทรศัพท์นัดคิว / สอบถาม</p>
+                    <p id="contact-phone-text" class="text-base font-bold text-navy">091-074-6430</p>
+                  </div>
+                </div>
+                <span class="text-xs font-semibold text-navy">โทรออก</span>
+              </a>
+            </div>
+
+            <!-- Official Social Links -->
+            <div class="pt-2 space-y-2">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">ช่องทางติดตามความรู้และผลงาน</p>
+              <a href="https://www.facebook.com/doctortrid/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg border border-slate-200 hover:bg-slatebg text-xs sm:text-sm font-medium text-navy transition-colors">
+                <span>Facebook: DOCTOR TRID คลินิกศัลยกรรมตกแต่ง</span>
+                <span class="text-medteal">&nearr;</span>
+              </a>
+              <a href="https://www.tiktok.com/@doctortridclinic" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg border border-slate-200 hover:bg-slatebg text-xs sm:text-sm font-medium text-navy transition-colors">
+                <span>TikTok คลินิก: @doctortridclinic</span>
+                <span class="text-medteal">&nearr;</span>
+              </a>
+              <a href="https://www.tiktok.com/@doctortrid" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between px-3.5 py-2.5 rounded-lg border border-slate-200 hover:bg-slatebg text-xs sm:text-sm font-medium text-navy transition-colors">
+                <span>TikTok หมอทริดให้ความรู้: @doctortrid</span>
+                <span class="text-medteal">&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Instant Consultation Form -->
+          <div class="lg:col-span-7">
+            <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="bg-slatebg rounded-2xl border border-slate-200/90 p-6 sm:p-8 shadow-card space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+                <div>
+                  <h3 class="text-lg font-bold text-navy">แบบฟอร์มลงทะเบียนนัดปรึกษาแพทย์</h3>
+                  <p class="text-xs text-slate-500 mt-0.5">ข้อมูลส่งตรงเข้าสู่ตารางคิวในระบบหลังบ้าน DOCTORTRID ADMIN ทันที</p>
+                </div>
+                <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-medteal/30 text-[11px] font-semibold text-medteal">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  ปรึกษาเบื้องต้นฟรี
+                </span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bk-name" class="block text-xs font-semibold text-navy mb-1.5">ชื่อ-นามสกุล (หรือชื่อเล่น) <span class="text-rose-500">*</span></label>
+                  <input id="bk-name" type="text" required placeholder="เช่น คุณกานดา ใจดี" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300/80 text-sm focus:outline-none focus:ring-2 focus:ring-medteal/30 focus:border-medteal" />
+                </div>
+                <div>
+                  <label for="bk-contact" class="block text-xs font-semibold text-navy mb-1.5">เบอร์โทรศัพท์ / LINE ID <span class="text-rose-500">*</span></label>
+                  <input id="bk-contact" type="text" required placeholder="เช่น 089-xxx-xxxx หรือ @lineid" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300/80 text-sm focus:outline-none focus:ring-2 focus:ring-medteal/30 focus:border-medteal" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="bk-procedure" class="block text-xs font-semibold text-navy mb-1.5">หัตถการที่สนใจ <span class="text-rose-500">*</span></label>
+                  <select id="bk-procedure" required class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300/80 text-sm focus:outline-none focus:ring-2 focus:ring-medteal/30 focus:border-medteal">
+                    <option value="จมูก (Rhinoplasty) — เสริมจมูก Closed / Open / แก้จมูก">จมูก (Rhinoplasty) — เสริมจมูก Closed / Open / แก้จมูก</option>
+                    <option value="ตาสองชั้นและกล้ามเนื้อตา — แผลเล็ก / แก้กล้ามเนื้อตาอ่อนแรง">ตาสองชั้นและกล้ามเนื้อตา — แผลเล็ก / แก้กล้ามเนื้อตาอ่อนแรง</option>
+                    <option value="คางและโครงหน้า — เสริมคาง / ดึงหน้า SMAS / ยกคิ้ว">คางและโครงหน้า — เสริมคาง / ดึงหน้า SMAS / ยกคิ้ว</option>
+                    <option value="หน้าอก (Breast Surgery) — เสริมหน้าอก รพ.เอกชน / ยกกระชับ">หน้าอก (Breast Surgery) — เสริมหน้าอก รพ.เอกชน / ยกกระชับ</option>
+                    <option value="ใบหูและผิวหนัง — แก้หูกาง / คีลอยด์ / ตัดไฝ">ใบหูและผิวหนัง — แก้หูกาง / คีลอยด์ / ตัดไฝ</option>
+                    <option value="ปรึกษาศัลยกรรมทั่วไป (ให้คุณหมอช่วยประเมิน)">ปรึกษาศัลยกรรมทั่วไป (ให้คุณหมอช่วยประเมิน)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="bk-date" class="block text-xs font-semibold text-navy mb-1.5">วันที่สะดวกเข้าปรึกษา</label>
+                  <input id="bk-date" type="date" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300/80 text-sm focus:outline-none focus:ring-2 focus:ring-medteal/30 focus:border-medteal" />
+                </div>
+              </div>
+
+              <div>
+                <label for="bk-notes" class="block text-xs font-semibold text-navy mb-1.5">รายละเอียดเพิ่มเติม (ถ้ามี)</label>
+                <textarea id="bk-notes" rows="3" placeholder="ระบุปัญหาที่กังวล ประวัติการผ่าตัดเดิม หรือช่วงเวลาที่สะดวก..." class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300/80 text-sm focus:outline-none focus:ring-2 focus:ring-medteal/30 focus:border-medteal resize-none"></textarea>
+              </div>
+
+              <div class="pt-1 flex flex-col sm:flex-row gap-3">
+                <button type="submit" class="flex-1 py-3 px-6 rounded-lg bg-medteal hover:bg-medteal-dark text-white font-semibold text-sm sm:text-base shadow-sm transition-colors">
+                  ยืนยันการส่งคำขอนัดปรึกษา
+                </button>
+                <button type="button" onclick="switchView('admin'); switchAdminTab('bookings');" class="py-3 px-4 rounded-lg border border-navy/25 text-navy hover:bg-navy hover:text-white text-xs sm:text-sm font-semibold transition-colors">
+                  ดูคิวในหลังบ้าน (Demo)
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CLEAN BOTTOM HOSPITAL CONTACT BAR (Exact Mockup_web.jpg Strip) -->
+    <div class="bg-slatebg border-t border-slate-200 py-6">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-5">
+        <div class="text-center md:text-left">
+          <p class="text-lg font-bold text-navy leading-tight">ปรึกษาเราได้ทันที</p>
+          <p class="text-xs text-slate-500 font-medium">Contact Us Now</p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-8 text-sm font-semibold text-navy">
+          <a id="bar-line-link" href="https://lin.ee/YXIqx0o" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-medteal transition-colors">
+            <span class="px-1.5 py-0.5 rounded bg-navy text-white text-[10px] font-bold">LINE</span>
+            <span id="bar-line-text">@DOCTORTRID</span>
+          </a>
+          <a id="bar-phone-link" href="tel:0910746430" class="inline-flex items-center gap-2 hover:text-medteal transition-colors">
+            <svg class="w-4 h-4 text-navy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span id="bar-phone-text">091-074-6430</span>
+          </a>
+          <a href="https://www.facebook.com/doctortrid/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-medteal transition-colors">
+            <span class="px-1.5 py-0.5 rounded bg-navy text-white text-[10px] font-bold">FB</span>
+            <span>DOCTOR TRID Clinic</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-slate-300 py-7 mt-auto">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <div>
+          <span class="font-bold text-white tracking-wide">DOCTOR<span class="text-teal-400">TRID</span></span>
+          <span class="mx-2 text-slate-500">|</span>
+          <span>หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง จังหวัดกาญจนบุรี</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <button type="button" onclick="switchView('admin')" class="text-teal-300 hover:text-white font-semibold transition-colors">
+            ระบบหลังบ้านคลินิก (Admin)
+          </button>
+          <span class="text-slate-500">&copy; <span id="footer-year">2026</span> DOCTORTRID</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fixed Mobile Bottom CTA Bar -->
+    <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 p-2.5 shadow-[0_-6px_20px_rgba(27,42,74,0.1)]">
+      <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+        <a id="mob-phone-link" href="tel:0910746430" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-navy text-white font-semibold text-xs">
+          <span>โทร</span>
+          <span id="mob-phone-text">091-074-6430</span>
+        </a>
+        <a id="mob-line-link" href="https://lin.ee/YXIqx0o" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-medteal text-white font-semibold text-xs">
+          <span>LINE</span>
+          <span id="mob-line-text">@DOCTORTRID</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 2: INTEGRATED ADMIN BACKEND ('DOCTORTRID ADMIN')                   -->
+  <!-- ======================================================================= -->
+  <div id="admin-view" class="hidden min-h-screen bg-slatebg flex">
+
+    <!-- Mobile Sidebar Overlay -->
+    <div id="admin-overlay" onclick="toggleAdminSidebar(false)" class="hidden fixed inset-0 z-40 bg-navy/60 lg:hidden"></div>
+
+    <!-- Deep Hospital Navy Left Sidebar -->
+    <aside id="admin-sidebar" class="fixed lg:sticky top-0 left-0 z-50 h-screen w-64 bg-navy text-white flex flex-col transition-transform duration-200 -translate-x-full lg:translate-x-0 shrink-0">
+      <!-- Brand Header -->
+      <div class="h-16 px-5 flex items-center justify-between border-b border-white/10">
+        <div>
+          <div class="text-base font-extrabold tracking-tight leading-none font-sans">
+            <span class="text-white">DOCTOR</span><span class="text-teal-400">TRID</span>
+          </div>
+          <div class="flex items-center gap-1.5 mt-1">
+            <span class="text-[10px] tracking-[0.2em] text-slate-300 uppercase font-semibold">ADMIN</span>
+            <span class="px-1.5 py-0.5 rounded bg-medteal/30 text-teal-200 text-[9px] font-bold uppercase">Demo Mode</span>
+          </div>
+        </div>
+        <button type="button" onclick="toggleAdminSidebar(false)" class="lg:hidden p-1 rounded text-slate-300 hover:text-white">✕</button>
+      </div>
+
+      <!-- 6 Admin Menu Tabs -->
+      <nav class="flex-1 px-3 py-4 space-y-1 overflow-y-auto text-sm">
+        <button type="button" data-tab="dashboard" onclick="switchAdminTab('dashboard')" class="admin-tab-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>ภาพรวมคลินิก</span>
+        </button>
+        <button type="button" data-tab="bookings" onclick="switchAdminTab('bookings')" class="admin-tab-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>คิวนัดปรึกษา</span>
+          <span id="sidebar-pending-badge" class="px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 text-[11px] font-bold">0</span>
+        </button>
+        <button type="button" data-tab="reviews" onclick="switchAdminTab('reviews')" class="admin-tab-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>จัดการรีวิว Before/After</span>
+        </button>
+        <button type="button" data-tab="procedures" onclick="switchAdminTab('procedures')" class="admin-tab-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>จัดการหัตถการ</span>
+        </button>
+        <button type="button" data-tab="articles" onclick="switchAdminTab('articles')" class="admin-tab-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>บทความ SEO</span>
+        </button>
+        <button type="button" data-tab="settings" onclick="switchAdminTab('settings')" class="admin-tab-btn w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg font-medium transition-colors">
+          <span>ตั้งค่าคลินิก &amp; รูปคุณหมอ</span>
+        </button>
+      </nav>
+
+      <!-- Back to Website -->
+      <div class="p-4 border-t border-white/10">
+        <button type="button" onclick="switchView('frontend')" class="w-full py-2.5 px-4 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-xs font-semibold transition-colors">
+          &larr; กลับหน้าเว็บไซต์
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Admin Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Topbar -->
+      <header class="sticky top-0 z-30 h-16 bg-white border-b border-slate-200 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button type="button" onclick="toggleAdminSidebar(true)" class="lg:hidden p-2 rounded-lg border border-slate-200 text-navy">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 id="admin-header-title" class="text-base sm:text-lg font-bold text-navy truncate">ภาพรวมคลินิก</h1>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="switchAdminTab('reviews')" class="px-3.5 py-2 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-xs font-semibold transition-colors">
+            + เพิ่มรีวิวใหม่
+          </button>
+          <button type="button" onclick="switchView('frontend')" class="px-3.5 py-2 rounded-lg border border-navy/20 text-navy hover:bg-navy hover:text-white text-xs font-semibold transition-colors">
+            กลับหน้าเว็บไซต์
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Panels -->
+      <main class="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
+
+        <!-- TAB 1: DASHBOARD -->
+        <section id="panel-dashboard" class="admin-panel space-y-6 animate-fade-up">
+          <!-- 4 Crisp KPI Cards with Top Teal/Navy Borders -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-white rounded-xl border border-slate-200 border-t-4 border-t-medteal p-5 shadow-sm">
+              <p class="text-xs font-semibold text-slate-500">คิวนัดสัปดาห์นี้</p>
+              <div class="flex items-baseline gap-2 mt-2">
+                <span id="kpi-bookings" class="text-3xl font-extrabold text-navy">0</span>
+                <span id="kpi-pending" class="text-xs font-semibold text-amber-600">รอยืนยัน 0</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 border-t-4 border-t-navy p-5 shadow-sm">
+              <p class="text-xs font-semibold text-slate-500">เคสจากเว็บไซต์</p>
+              <div class="flex items-baseline gap-2 mt-2">
+                <span id="kpi-leads" class="text-3xl font-extrabold text-navy">148</span>
+                <span class="text-xs font-semibold text-medteal">+14% เดือนนี้</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 border-t-4 border-t-medteal p-5 shadow-sm">
+              <p class="text-xs font-semibold text-slate-500">รีวิวเคสในระบบ</p>
+              <div class="flex items-baseline gap-2 mt-2">
+                <span id="kpi-reviews" class="text-3xl font-extrabold text-navy">0</span>
+                <span id="kpi-reviews-sub" class="text-xs text-slate-400">เผยแพร่อยู่</span>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200 border-t-4 border-t-navy p-5 shadow-sm">
+              <p class="text-xs font-semibold text-slate-500">บทความ SEO</p>
+              <div class="flex items-baseline gap-2 mt-2">
+                <span id="kpi-articles" class="text-3xl font-extrabold text-navy">0</span>
+                <span class="text-xs text-slate-400">บทความออนไลน์</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side-by-Side: Recent Appointments + Quick Upload Review Widget -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-7 bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+              <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
+                <div>
+                  <h2 class="text-base font-bold text-navy">ตารางนัดปรึกษาเบื้องต้น</h2>
+                  <p class="text-xs text-slate-400">คลิกที่ป้ายสถานะเพื่อสลับ รอยืนยัน &rarr; ยืนยันแล้ว &rarr; ตรวจแล้ว</p>
+                </div>
+                <button type="button" onclick="switchAdminTab('bookings')" class="text-xs font-semibold text-medteal hover:underline">จัดการทั้งหมด &rarr;</button>
+              </div>
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="bg-slatebg text-[11px] font-bold uppercase text-slate-500 border-b border-slate-100">
+                      <th class="py-3 px-4">คนไข้</th>
+                      <th class="py-3 px-4">หัตถการ</th>
+                      <th class="py-3 px-4 text-right">สถานะ</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dash-bookings-tbody" class="divide-y divide-slate-100"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Quick Upload Review Widget -->
+            <div class="lg:col-span-5 bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+              <h2 class="text-base font-bold text-navy mb-1">อัปโหลดรูปรีวิวด่วน</h2>
+              <p class="text-xs text-slate-400 mb-4">ลากวางรูป Before/After แล้วเผยแพร่ขึ้นหน้าเว็บทันที</p>
+              <form id="quick-rev-form" onsubmit="handleReviewSave(event, 'quick')" class="space-y-3">
+                <div id="quick-dropzone" onclick="document.getElementById('quick-file').click()" class="border-2 border-dashed border-slate-200 hover:border-medteal rounded-xl p-4 text-center cursor-pointer bg-slatebg/60 transition-colors">
+                  <input id="quick-file" type="file" accept="image/*" class="hidden" onchange="handleReviewFile(event, 'quick')" />
+                  <img id="quick-preview" src="" alt="Preview" class="hidden max-h-28 mx-auto rounded-lg mb-2 object-cover" />
+                  <p id="quick-drop-text" class="text-xs font-medium text-slate-600">ลากและวางรูปภาพที่นี่ หรือคลิกเลือกไฟล์</p>
+                </div>
+                <input id="quick-title" type="text" required placeholder="ชื่อเคส เช่น เสริมจมูก Open ปรับโครงสร้าง" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                <select id="quick-category" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-sm bg-white focus:outline-none focus:border-medteal">
+                  <option value="จมูก">จมูก</option>
+                  <option value="ตาสองชั้น & กล้ามเนื้อตา">ตาสองชั้น &amp; กล้ามเนื้อตา</option>
+                  <option value="คาง & ดึงหน้า">คาง &amp; ดึงหน้า</option>
+                  <option value="หน้าอก">หน้าอก</option>
+                  <option value="ใบหู">ใบหู</option>
+                </select>
+                <div class="flex items-center justify-between pt-1">
+                  <label class="inline-flex items-center gap-2 cursor-pointer">
+                    <input id="quick-visible" type="checkbox" checked class="sr-only toggle-checkbox" />
+                    <div class="toggle-track w-10 h-5 bg-slate-300 rounded-full relative transition-colors">
+                      <div class="toggle-thumb w-4 h-4 bg-white rounded-full shadow absolute top-0.5 left-0.5 transition-transform"></div>
+                    </div>
+                    <span class="text-xs font-medium text-navy">แสดงบนหน้าเว็บ</span>
+                  </label>
+                  <button type="submit" class="px-4 py-2 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-xs font-semibold transition-colors">
+                    บันทึกและเผยแพร่
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: APPOINTMENTS MANAGER -->
+        <section id="panel-bookings" class="admin-panel hidden space-y-5 animate-fade-up">
+          <div class="bg-white rounded-xl border border-slate-200 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div id="bk-filter-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar"></div>
+            <button type="button" onclick="exportBookingsCSV()" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-navy hover:bg-navy-dark text-white text-xs font-semibold transition-colors shrink-0">
+              <span>Export CSV</span>
+            </button>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm min-w-[720px]">
+                <thead>
+                  <tr class="bg-slatebg text-[11px] font-bold uppercase text-slate-500 border-b border-slate-200">
+                    <th class="py-3.5 px-4">คนไข้ / ติดต่อ</th>
+                    <th class="py-3.5 px-4">หัตถการที่สนใจ</th>
+                    <th class="py-3.5 px-4">วันที่สะดวก</th>
+                    <th class="py-3.5 px-4">รายละเอียด</th>
+                    <th class="py-3.5 px-4">สถานะ (คลิกเพื่อเปลี่ยน)</th>
+                    <th class="py-3.5 px-4 text-right">ลบ</th>
+                  </tr>
+                </thead>
+                <tbody id="full-bookings-tbody" class="divide-y divide-slate-100"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 3: REVIEWS CMS -->
+        <section id="panel-reviews" class="admin-panel hidden space-y-6 animate-fade-up">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+            <h2 class="text-base font-bold text-navy mb-4">เพิ่มรีวิว Before / After ใหม่</h2>
+            <form id="full-rev-form" onsubmit="handleReviewSave(event, 'full')" class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+              <div class="lg:col-span-5 space-y-3">
+                <div id="full-dropzone" onclick="document.getElementById('full-file').click()" class="border-2 border-dashed border-slate-200 hover:border-medteal rounded-xl p-6 text-center cursor-pointer bg-slatebg/60">
+                  <input id="full-file" type="file" accept="image/*" class="hidden" onchange="handleReviewFile(event, 'full')" />
+                  <img id="full-preview" src="" alt="Preview" class="hidden max-h-36 mx-auto rounded-lg mb-2 object-cover" />
+                  <p id="full-drop-text" class="text-xs font-semibold text-navy">ลากและวางรูปภาพ Before/After หรือคลิกเลือกไฟล์</p>
+                </div>
+                <input id="full-url" type="url" placeholder="หรือวาง URL รูปภาพ (https://...)" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs focus:outline-none focus:border-medteal" />
+              </div>
+
+              <div class="lg:col-span-7 space-y-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <input id="full-title" type="text" required placeholder="ชื่อเคสรีวิว *" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                  <select id="full-category" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm bg-white focus:outline-none focus:border-medteal">
+                    <option value="จมูก">จมูก</option>
+                    <option value="ตาสองชั้น & กล้ามเนื้อตา">ตาสองชั้น &amp; กล้ามเนื้อตา</option>
+                    <option value="คาง & ดึงหน้า">คาง &amp; ดึงหน้า</option>
+                    <option value="หน้าอก">หน้าอก</option>
+                    <option value="ใบหู">ใบหู</option>
+                  </select>
+                </div>
+                <input id="full-tag" type="text" placeholder="เทคนิคที่ใช้ เช่น เสริมจมูก Open, ดึงหน้า SMAS" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                <textarea id="full-detail" rows="2" placeholder="รายละเอียดเคสสั้นๆ..." class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal resize-none"></textarea>
+                <div class="flex items-center justify-between pt-1">
+                  <label class="inline-flex items-center gap-2 cursor-pointer">
+                    <input id="full-visible" type="checkbox" checked class="sr-only toggle-checkbox" />
+                    <div class="toggle-track w-10 h-5 bg-slate-300 rounded-full relative transition-colors">
+                      <div class="toggle-thumb w-4 h-4 bg-white rounded-full shadow absolute top-0.5 left-0.5 transition-transform"></div>
+                    </div>
+                    <span class="text-xs font-medium text-navy">แสดงบนหน้าเว็บ</span>
+                  </label>
+                  <button type="submit" class="px-5 py-2.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-sm font-semibold transition-colors">
+                    บันทึกรีวิว
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div id="admin-reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+        </section>
+
+        <!-- TAB 4: PROCEDURES CMS -->
+        <section id="panel-procedures" class="admin-panel hidden space-y-5 animate-fade-up">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+            <h2 class="text-base font-bold text-navy">จัดการข้อมูลหัตถการ 5 หมวดหลัก</h2>
+            <p class="text-xs text-slate-500 mt-0.5">แก้ไขชื่อ คำอธิบาย หรือรายละเอียดคลินิกของแต่ละการ์ด แล้วกดบันทึกเพื่ออัปเดตหน้าเว็บทันที</p>
+          </div>
+          <div id="admin-procedures-list" class="space-y-4"></div>
+        </section>
+
+        <!-- TAB 5: ARTICLES SEO CMS -->
+        <section id="panel-articles" class="admin-panel hidden space-y-6 animate-fade-up">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div class="lg:col-span-5 bg-white rounded-xl border border-slate-200 p-5 shadow-sm h-fit">
+              <h2 class="text-base font-bold text-navy mb-4">เพิ่มบทความ SEO ใหม่</h2>
+              <form id="art-form" onsubmit="handleArticleAdd(event)" class="space-y-3">
+                <input id="art-title" type="text" required placeholder="หัวข้อบทความ *" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                <select id="art-cat" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm bg-white focus:outline-none focus:border-medteal">
+                  <option value="ศัลยกรรมจมูก">ศัลยกรรมจมูก</option>
+                  <option value="รอบดวงตา">รอบดวงตา</option>
+                  <option value="ศัลยกรรมหน้าอก">ศัลยกรรมหน้าอก</option>
+                  <option value="การเตรียมตัว & ดูแลหลังทำ">การเตรียมตัว &amp; ดูแลหลังทำ</option>
+                </select>
+                <textarea id="art-summary" rows="2" required placeholder="คำโปรยสั้นๆ (Meta Description) *" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal resize-none"></textarea>
+                <textarea id="art-content" rows="5" required placeholder="เนื้อหาบทความฉบับเต็ม *" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal"></textarea>
+                <button type="submit" class="w-full py-2.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-sm font-semibold transition-colors">
+                  เพิ่มและเผยแพร่บทความ
+                </button>
+              </form>
+            </div>
+            <div class="lg:col-span-7 bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
+              <h3 class="text-base font-bold text-navy">รายการบทความในระบบ</h3>
+              <div id="admin-articles-list" class="space-y-3"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 6: CLINIC SETTINGS & DOCTOR PHOTO -->
+        <section id="panel-settings" class="admin-panel hidden animate-fade-up">
+          <div class="bg-white rounded-xl border border-slate-200 p-5 sm:p-6 shadow-sm max-w-3xl">
+            <h2 class="text-base font-bold text-navy mb-1">ตั้งค่าคลินิก &amp; รูปถ่ายคุณหมอ</h2>
+            <p class="text-xs text-slate-500 mb-5">อัปโหลดรูปจริงของคุณหมอทริดหรือแก้ไขข้อมูลติดต่อ เพื่ออัปเดตหน้าเว็บไซต์ทันที</p>
+
+            <form id="settings-form" onsubmit="handleSettingsSave(event)" class="space-y-4">
+              <!-- Doctor Portrait Drag & Drop / URL -->
+              <div class="p-4 rounded-xl bg-slatebg border border-slate-200 space-y-3">
+                <div class="flex items-center justify-between">
+                  <label class="text-xs font-bold text-navy">รูปถ่ายคุณหมอหน้าแรก (Hero Portrait)</label>
+                  <button type="button" onclick="document.getElementById('doc-file-input').click()" class="text-xs font-semibold text-medteal hover:underline">
+                    + เลือกไฟล์รูปจากเครื่อง
+                  </button>
+                  <input id="doc-file-input" type="file" accept="image/*" class="hidden" onchange="handleDoctorPhotoFile(event)" />
+                </div>
+                <input id="set-doc-img" type="text" placeholder="วาง URL รูปคุณหมอ (https://...) หรือกดเลือกไฟล์ด้านบน" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-navy mb-1">หัวข้อหลักหน้าแรก (Headline)</label>
+                <input id="set-headline" type="text" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-navy mb-1">ชื่อแพทย์และวุฒิบัตร</label>
+                <input id="set-doctor" type="text" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-semibold text-navy mb-1">เบอร์โทรศัพท์คลินิก</label>
+                  <input id="set-phone" type="text" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-navy mb-1">LINE Official ID</label>
+                  <input id="set-line" type="text" class="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:border-medteal" />
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-100">
+                <button type="button" onclick="openConfirm('รีเซ็ตข้อมูลเริ่มต้น?', 'ข้อมูลที่แก้ไขทั้งหมดจะกลับคืนสู่ค่าเริ่มต้นของระบบ Demo', resetDemoData)" class="px-4 py-2.5 rounded-lg border border-rose-200 text-rose-600 hover:bg-rose-50 text-xs font-semibold">
+                  รีเซ็ตข้อมูลเริ่มต้น
+                </button>
+                <button type="submit" class="px-6 py-2.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-sm font-semibold shadow-sm transition-colors">
+                  บันทึกการตั้งค่า
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+  <!-- ======================================================================= -->
+  <!-- MODALS (Procedure Detail, Review Lightbox, Article Reader, Confirm)     -->
+  <!-- ======================================================================= -->
+
+  <!-- Hospital Procedure Detail Modal -->
+  <div id="proc-modal" class="hidden fixed inset-0 z-50 bg-navy/70 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('proc-modal')">
+    <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl animate-fade-up max-h-[90vh] flex flex-col">
+      <div class="px-6 py-4 bg-navy text-white flex items-center justify-between">
+        <div>
+          <span id="pm-num" class="text-xs font-bold text-teal-300 uppercase tracking-wider">PROCEDURE</span>
+          <h3 id="pm-title" class="text-lg sm:text-xl font-bold mt-0.5"></h3>
+        </div>
+        <button type="button" onclick="closeModal('proc-modal')" class="p-1.5 rounded-lg hover:bg-white/10 text-white">✕</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-sm text-slate-600">
+        <p id="pm-summary" class="text-navy font-medium leading-relaxed"></p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl bg-slatebg border border-slate-200">
+            <p class="text-[11px] font-bold uppercase text-medteal mb-1">เทคนิคและรายละเอียด</p>
+            <p id="pm-tech" class="text-xs text-navy leading-relaxed"></p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slatebg border border-slate-200">
+            <p class="text-[11px] font-bold uppercase text-navy mb-1">การระงับความรู้สึก &amp; สถานที่</p>
+            <p id="pm-anesthesia" class="text-xs text-navy leading-relaxed"></p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slatebg border border-slate-200">
+            <p class="text-[11px] font-bold uppercase text-medteal mb-1">ระยะเวลาพักฟื้น</p>
+            <p id="pm-recovery" class="text-xs text-navy leading-relaxed"></p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-slatebg border border-slate-200">
+            <p class="text-[11px] font-bold uppercase text-navy mb-1">การเตรียมตัวเบื้องต้น</p>
+            <p id="pm-prep" class="text-xs text-navy leading-relaxed"></p>
+          </div>
+        </div>
+        <div class="pt-2 flex flex-wrap gap-3">
+          <button type="button" id="pm-book-btn" class="flex-1 py-3 px-5 rounded-lg bg-medteal hover:bg-medteal-dark text-white font-semibold text-sm transition-colors">
+            นัดปรึกษาหัตถการนี้
+          </button>
+          <a href="https://lin.ee/YXIqx0o" target="_blank" rel="noopener noreferrer" class="py-3 px-5 rounded-lg bg-navy hover:bg-navy-dark text-white font-semibold text-sm transition-colors">
+            ทัก LINE @DOCTORTRID
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Lightbox Modal -->
+  <div id="rev-modal" class="hidden fixed inset-0 z-50 bg-navy/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('rev-modal')">
+    <div class="bg-white rounded-2xl max-w-xl w-full overflow-hidden shadow-2xl animate-fade-up">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between">
+        <span id="rm-cat" class="px-2.5 py-1 rounded-md bg-medteal-soft text-medteal text-xs font-bold"></span>
+        <button type="button" onclick="closeModal('rev-modal')" class="p-1 text-slate-400 hover:text-navy">✕</button>
+      </div>
+      <div class="p-5 space-y-4">
+        <div id="rm-visual" class="rounded-xl overflow-hidden aspect-[16/10] bg-slatebg border border-slate-200"></div>
+        <div>
+          <h3 id="rm-title" class="text-lg font-bold text-navy"></h3>
+          <p id="rm-tag" class="text-xs font-semibold text-medteal mt-0.5"></p>
+          <p id="rm-detail" class="text-sm text-slate-600 mt-2 leading-relaxed"></p>
+        </div>
+        <button type="button" id="rm-consult-btn" class="w-full py-2.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white font-semibold text-sm">
+          สอบถามเคสลักษณะนี้
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article Reader Modal -->
+  <div id="art-modal" class="hidden fixed inset-0 z-50 bg-navy/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('art-modal')">
+    <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl animate-fade-up max-h-[88vh] flex flex-col">
+      <div class="px-6 py-4 bg-slatebg border-b border-slate-200 flex items-center justify-between">
+        <span id="am-cat" class="px-2.5 py-1 rounded-md bg-white border border-medteal/30 text-medteal text-xs font-bold"></span>
+        <button type="button" onclick="closeModal('art-modal')" class="p-1 text-slate-400 hover:text-navy">✕</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4">
+        <h3 id="am-title" class="text-xl font-bold text-navy leading-snug"></h3>
+        <p class="text-xs text-slate-400">โดย นพ.ธฤต ลั่นซ้าย (หมอทริด) • แพทย์เฉพาะทางศัลยกรรมตกแต่ง</p>
+        <div id="am-content" class="text-sm text-slate-700 leading-relaxed whitespace-pre-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-[60] bg-navy/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('confirm-modal')">
+    <div class="bg-white rounded-xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+      <div>
+        <h3 id="cf-title" class="text-base font-bold text-navy">ยืนยันการดำเนินการ</h3>
+        <p id="cf-desc" class="text-xs text-slate-500 mt-1 leading-relaxed"></p>
+      </div>
+      <div class="flex justify-end gap-2">
+        <button type="button" onclick="closeModal('confirm-modal')" class="px-4 py-2 rounded-lg border border-slate-200 text-xs font-semibold text-slate-600">ยกเลิก</button>
+        <button type="button" id="cf-ok-btn" class="px-4 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-xs font-semibold text-white">ยืนยัน</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-box" class="fixed top-20 right-4 z-[70] space-y-2 max-w-xs w-full pointer-events-none"></div>
+
+
+  <!-- ======================================================================= -->
+  <!-- JAVASCRIPT APPLICATION & LOCALSTORAGE ENGINE                            -->
+  <!-- ======================================================================= -->
+  <script>
+    const STORAGE_KEY = 'doctortrid_hospital_v1';
+
+    /* Default Initial State (100% Real Clinical Content, Zero Lorem Ipsum) */
+    function getDefaultState() {
+      return {
+        settings: {
+          headline: 'หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง',
+          doctorName: 'Board certified Plastic surgeon, Thailand • นพ.ธฤต ลั่นซ้าย',
+          phone: '091-074-6430',
+          lineId: '@DOCTORTRID',
+          lineUrl: 'https://lin.ee/YXIqx0o',
+          doctorImageUrl: '',
+        },
+        procedures: [
+          {
+            id: 1,
+            accent: 'teal',
+            title: 'จมูก',
+            subtitle: 'Rhinoplasty',
+            summary: 'เสริมจมูก Closed & Open ปรับโครงสร้างกระดูกอ่อน แต่งปีกจมูก และแก้จมูก',
+            tech: 'Closed Rhinoplasty (เหลาซิลิโคนอเมริกาเฉพาะบุคคล) และ Open Rhinoplasty ปรับโครงสร้างด้วยกระดูกอ่อนซี่โครง/หลังหู/ผนังกั้นจมูก รวมถึงตัดปีกจมูกและแก้จมูก',
+            anesthesia: 'Closed ใช้ยาชาเฉพาะที่ (30–60 นาที) • Open ผ่าตัดภายใต้การดมยาสลบโดยวิสัญญีแพทย์ใน รพ.เอกชน',
+            recovery: 'บวมช้ำน้อยใน 3–7 วัน ตัดไหม 7–10 วัน ทรงเริ่มเข้าที่สวยงามใน 1–3 เดือน',
+            prep: 'งดวิตามินอี น้ำมันปลา อาหารเสริม และแอลกอฮอล์อย่างน้อย 1–2 สัปดาห์ก่อนผ่าตัด',
+          },
+          {
+            id: 2,
+            accent: 'navy',
+            title: 'ตาสองชั้นและกล้ามเนื้อตา',
+            subtitle: 'Eye Surgery',
+            summary: 'ทำตาสองชั้นแผลเล็ก/ตัดหนังตาเกิน แก้กล้ามเนื้อตาอ่อนแรง ตัดถุงใต้ตา เติมไขมัน',
+            tech: 'ตาสองชั้นแผลเล็ก (Mini-incision), กรีดยาวตัดหนังตาเกิน, แก้ไขกล้ามเนื้อตาอ่อนแรง (Ptosis), ปลูกถ่ายไขมันแก้เบ้าตาลึก, ตัดถุงใต้ตา และเปิดหัวตา',
+            anesthesia: 'ยาชาเฉพาะที่ ร่วมกับเทคนิคเย็บละเอียดประณีต ช่วยลดอาการบวมช้ำ',
+            recovery: 'ตัดไหมภายใน 5–7 วัน แต่งหน้าได้หลังตัดไหม 2–3 วัน ชั้นตาเข้าที่ธรรมชาติใน 1–3 เดือน',
+            prep: 'งดใส่คอนแทคเลนส์ในวันผ่าตัด เตรียมแว่นกันแดด และงดอาหารเสริมที่ทำให้เลือดออกง่าย',
+          },
+          {
+            id: 3,
+            accent: 'teal',
+            title: 'คางและโครงหน้า',
+            subtitle: 'Facelift & Chin',
+            summary: 'เสริมคางแผลใน/แผลนอก ดึงหน้าชั้นลึก SMAS ยกคิ้ว ดึงหางตา ตกแต่งริมฝีปาก',
+            tech: 'ดึงหน้าชั้นลึก SMAS ยกกระชับแก้มและกรอบหน้า, ยกคิ้วซ่อนแผล, ดึงหางตา, เสริมคางเหลาแนบกระดูก (แผลใน/ใต้คาง) และตกแต่งริมฝีปาก',
+            anesthesia: 'เสริมคาง/ยกคิ้วใช้ยาชาเฉพาะที่ • ดึงหน้า SMAS ดมยาสลบโดยวิสัญญีแพทย์ในห้องผ่าตัด รพ.เอกชน',
+            recovery: 'เสริมคางพักฟื้น 5–7 วัน • ดึงหน้า SMAS ตัดไหม 7–14 วัน และนัดติดตามผลต่อเนื่อง',
+            prep: 'แจ้งประวัติโรคประจำตัวและยาที่ทานประจำอย่างละเอียด งดสูบบุหรี่อย่างน้อย 2 สัปดาห์',
+          },
+          {
+            id: 4,
+            accent: 'navy',
+            title: 'หน้าอก',
+            subtitle: 'Breast Surgery',
+            summary: 'เสริมหน้าอกโดยวิสัญญีแพทย์ใน รพ.เอกชน (Motiva, Mentor) ยกกระชับ และลดขนาด',
+            tech: 'เสริมหน้าอกซิลิโคนแท้ผ่าน อย. (Motiva, Mentor, Allergan, Silimed) วางใต้กล้ามเนื้อ/Dual Plane, ยกกระชับหน้าอก, ลดขนาดหน้าอก และลดขนาดหัวนม',
+            anesthesia: 'ผ่าตัดภายใต้การดมยาสลบในห้องผ่าตัดโรงพยาบาลเอกชน พร้อมทีมวิสัญญีแพทย์ดูแล 1:1',
+            recovery: 'พักฟื้น 5–7 วัน สวม Support Bra ต่อเนื่อง งดยกของหนักและออกกำลังกายหนัก 4–6 สัปดาห์',
+            prep: 'งดน้ำและอาหารอย่างน้อย 6–8 ชั่วโมงก่อนเวลาผ่าตัด ตรวจสุขภาพพื้นฐานก่อนดมยาสลบ',
+          },
+          {
+            id: 5,
+            accent: 'teal',
+            title: 'ใบหูและผิวหนัง',
+            subtitle: 'Ear & Skin',
+            summary: 'แก้ไขหูกาง เย็บรูหู รักษาแผลเป็นคีลอยด์ ตัดไฝ ติ่งเนื้อ และรักษามะเร็งผิวหนัง',
+            tech: 'ผ่าตัดแก้หูกาง (Otoplasty) ซ่อนแผลหลังใบหู, เย็บซ่อมติ่งหูฉีกขาด/รูหูขยาย, ฉีดและผ่าตัดแต่งแผลเป็นคีลอยด์, ตัดไฝ ติ่งเนื้อ ซีสต์ และส่งตรวจชิ้นเนื้อ',
+            anesthesia: 'ยาชาเฉพาะที่ ทำเสร็จสามารถเดินทางกลับบ้านได้ทันที ไม่ต้องนอนโรงพยาบาล',
+            recovery: 'ดูแลแผลแห้งสะอาด ตัดไหม 7–10 วัน แก้หูกางสวมสายคาดศีรษะตอนนอน 2–4 สัปดาห์',
+            prep: 'สระผมและทำความสะอาดผิวบริเวณที่จะทำหัตถการให้เรียบร้อยก่อนมาคลินิก',
+          },
+        ],
+        bookings: [
+          {
+            id: 'bk-1',
+            name: 'คุณวิริยา',
+            contact: '089-412-5581',
+            procedure: 'จมูก (Rhinoplasty) — เสริมจมูก Open',
+            date: '2026-12-09',
+            notes: 'ต้องการปรึกษาแก้จมูกและปรับโครงสร้างปลายด้วยกระดูกอ่อนหลังหู',
+            status: 'ยืนยันแล้ว',
+          },
+          {
+            id: 'bk-2',
+            name: 'คุณณัฐพล',
+            contact: '081-735-2940',
+            procedure: 'ตาสองชั้นและกล้ามเนื้อตา',
+            date: '2026-12-10',
+            notes: 'หนังตาตกและตาชั้นเดียว สนใจทำตาสองชั้นธรรมชาติ',
+            status: 'รอยืนยัน',
+          },
+          {
+            id: 'bk-3',
+            name: 'คุณพิมพ์ใจ',
+            contact: '092-618-4410',
+            procedure: 'แก้ไขกล้ามเนื้อตาอ่อนแรง',
+            date: '2026-12-11',
+            notes: 'ตาปรือข้างขวา รู้สึกต้องเลิกคิ้วตลอดเวลา สะดวกช่วงบ่าย',
+            status: 'ยืนยันแล้ว',
+          },
+          {
+            id: 'bk-4',
+            name: 'คุณธนา',
+            contact: '086-904-1127',
+            procedure: 'คางและโครงหน้า — ดึงหน้า SMAS',
+            date: '2026-12-12',
+            notes: 'อายุ 54 ปี สนใจดึงหน้าชั้นลึกเก็บกรอบหน้าและร่องแก้ม',
+            status: 'ตรวจแล้ว',
+          },
+        ],
+        reviews: [
+          {
+            id: 'rev-1',
+            title: 'เสริมจมูกแบบ Open ปรับโครงสร้างปลายพุ่งละมุน',
+            category: 'จมูก',
+            tag: 'Open Rhinoplasty • หลังทำ 3 เดือน',
+            detail: 'ปรับโครงสร้างด้วยกระดูกอ่อนผนังกั้นจมูกและหลังหู แก้ปัญหาจมูกสั้นและปลายงุ้มให้ได้สโลปเป็นธรรมชาติ',
+            imageUrl: '',
+            visible: true,
+          },
+          {
+            id: 'rev-2',
+            title: 'ตาสองชั้นแผลเล็ก + แก้ไขกล้ามเนื้อตาอ่อนแรง',
+            category: 'ตาสองชั้น & กล้ามเนื้อตา',
+            tag: 'Ptosis Correction • หลังทำ 2 เดือน',
+            detail: 'ปรับระดับกล้ามเนื้อยกเปลือกตาให้เปิดสดใสเท่ากันทั้งสองข้าง ลดอาการเลิกคิ้วและชั้นตาหลบใน',
+            imageUrl: '',
+            visible: true,
+          },
+          {
+            id: 'rev-3',
+            title: 'ดึงหน้าชั้นลึก SMAS ยกกระชับกรอบหน้า',
+            category: 'คาง & ดึงหน้า',
+            tag: 'SMAS Facelift • หลังทำ 4 เดือน',
+            detail: 'ผ่าตัดในห้องผ่าตัด รพ.เอกชนพร้อมทีมวิสัญญีแพทย์ ร่องแก้มตื้นลง กรอบหน้าคมชัด ซ่อนแผลเนียน',
+            imageUrl: '',
+            visible: true,
+          },
+          {
+            id: 'rev-4',
+            title: 'เสริมหน้าอกซิลิโคน Motiva ทรงธรรมชาติ',
+            category: 'หน้าอก',
+            tag: 'Breast Augmentation • หลังทำ 6 เดือน',
+            detail: 'เลือกขนาดพอดีฐานหน้าอก วางใต้กล้ามเนื้อ เนินอกนุ่มเนียนเป็นธรรมชาติ แผลใต้ราวนมขนาดเล็ก',
+            imageUrl: '',
+            visible: true,
+          },
+          {
+            id: 'rev-5',
+            title: 'เสริมจมูกแบบ Closed เหลาซิลิโคนอเมริกา',
+            category: 'จมูก',
+            tag: 'Closed Rhinoplasty • หลังทำ 1 เดือน',
+            detail: 'เหลาซิลิโคนแนบฐานกระดูกเฉพาะบุคคล บวมช้ำน้อย พักฟื้นไว ไม่มีแผลภายนอก',
+            imageUrl: '',
+            visible: true,
+          },
+          {
+            id: 'rev-6',
+            title: 'ผ่าตัดแก้ไขหูกาง ซ่อนแผลหลังใบหู',
+            category: 'ใบหู',
+            tag: 'Otoplasty • หลังทำ 2 เดือน',
+            detail: 'ปรับองศากระดูกอ่อนใบหูให้แนบรับกับศีรษะอย่างสมดุล ซ่อนแนวแผลด้านหลังใบหู',
+            imageUrl: '',
+            visible: true,
+          },
+        ],
+        articles: [
+          {
+            id: 'art-1',
+            title: 'เสริมจมูกแบบ Closed กับ Open ต่างกันอย่างไร เลือกแบบไหนดี',
+            category: 'ศัลยกรรมจมูก',
+            summary: 'เปรียบเทียบข้อดี ข้อจำกัด และเกณฑ์เลือกเทคนิคเสริมจมูกให้เหมาะกับโครงสร้างจมูกเดิมของคุณอย่างปลอดภัย',
+            content: '1. เทคนิค Closed: เปิดแผลขนาดเล็กในรูจมูก เหมาะกับผู้ที่มีฐานจมูกเดิมดี ต้องการเพิ่มสันและปรับปลายให้ละมุน พักฟื้นไว บวมช้ำน้อย\n\n2. เทคนิค Open: เปิดแผลฐานจมูกเพื่อปรับโครงสร้างกระดูกอ่อนภายในทั้งหมด เหมาะกับเคสจมูกสั้น จมูกใหญ่ ฐานคดเอียง หรือเคสแก้จมูก\n\nคำแนะนำจากหมอทริด: ควรตรวจประเมินโครงสร้างจริงกับแพทย์เฉพาะทางเพื่อเลือกวิธีที่ปลอดภัยและคุ้มค่าที่สุดสำหรับคุณครับ',
+            published: true,
+          },
+          {
+            id: 'art-2',
+            title: 'การเตรียมตัวก่อนผ่าตัดศัลยกรรม เพื่อความปลอดภัยสูงสุด',
+            category: 'การเตรียมตัว & ดูแลหลังทำ',
+            summary: 'เช็กลิสต์สำคัญก่อนวันผ่าตัด ช่วยลดความเสี่ยง ลดอาการบวมช้ำ และช่วยให้แผลฟื้นตัวได้เร็วขึ้น',
+            content: '1. แจ้งประวัติโรคประจำตัว ยาที่ทานประจำ และประวัติการแพ้ยาให้แพทย์ทราบอย่างครบถ้วน\n2. งดวิตามินอี น้ำมันปลา แปะก๊วย และอาหารเสริม 1–2 สัปดาห์ก่อนผ่าตัด\n3. งดสูบบุหรี่และแอลกอฮอล์อย่างน้อย 2 สัปดาห์ก่อนและหลังผ่าตัด\n4. กรณีดมยาสลบ งดน้ำและอาหารทุกชนิดอย่างน้อย 6–8 ชั่วโมงก่อนเวลาผ่าตัด',
+            published: true,
+          },
+          {
+            id: 'art-3',
+            title: 'เช็กอาการกล้ามเนื้อตาอ่อนแรง และแนวทางผ่าตัดแก้ไข',
+            category: 'รอบดวงตา',
+            summary: 'สังเกตสัญญาณตาปรือ ตาง่วงนอน หรือเลิกคิ้วบ่อย พร้อมวิธีผ่าตัดปรับกล้ามเนื้อตาให้ดวงตาเปิดสดใส',
+            content: 'ภาวะกล้ามเนื้อตาอ่อนแรง (Ptosis) เกิดจากกล้ามเนื้อยกเปลือกตาทำงานได้น้อยกว่าปกติ ทำให้ขอบเปลือกตาบนลงมาบังตาดำมากกว่าปกติ ดูคล้ายคนง่วงนอน และมักต้องเลิกคิ้วช่วยจนเกิดรอยย่นหน้าผาก\n\nแนวทางแก้ไข: แพทย์เฉพาะทางจะผ่าตัดปรับระดับและเย็บกระชับกล้ามเนื้อยกเปลือกตาร่วมกับการจัดชั้นตาใหม่ เพื่อให้ดวงตาเปิดกว้างสดใสและสมดุลทั้งสองข้าง',
+            published: true,
+          },
+          {
+            id: 'art-4',
+            title: 'การดูแลตัวเองหลังผ่าตัดเสริมหน้าอก ครบทุกขั้นตอน',
+            category: 'ศัลยกรรมหน้าอก',
+            summary: 'วิธีปฏิบัติตัวหลังเสริมหน้าอกอย่างถูกต้อง ช่วยให้ทรงสวยเข้าที่ นิ่มเป็นธรรมชาติ และลดโอกาสเกิดพังผืด',
+            content: '1. สวมชุด Support Bra อย่างต่อเนื่องตามคำแนะนำแพทย์\n2. ระวังแผลไม่ให้โดนน้ำจนกว่าจะตัดไหมและแพทย์อนุญาต\n3. งดยกของหนักหรือกางแขนยกสูงในช่วง 2–4 สัปดาห์แรก\n4. นอนหงายหนุนหมอนสูงเล็กน้อยในช่วง 2 สัปดาห์แรกเพื่อลดอาการบวมตึง\n5. มาตามนัดติดตามอาการ (1 สัปดาห์, 1 เดือน, 3 เดือน และ 6 เดือน) อย่างสม่ำเสมอ',
+            published: true,
+          },
+        ],
+      };
+    }
+
+    let state = loadState();
+    let activeReviewCat = 'ทั้งหมด';
+    let activeBookingFilter = 'ทั้งหมด';
+    let currentAdminTab = 'dashboard';
+    let pendingUpload = { quick: '', full: '' };
+    let confirmAction = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return getDefaultState();
+        const parsed = JSON.parse(raw);
+        const def = getDefaultState();
+        return {
+          settings: { ...def.settings, ...(parsed.settings || {}) },
+          procedures: Array.isArray(parsed.procedures) && parsed.procedures.length === 5 ? parsed.procedures : def.procedures,
+          bookings: Array.isArray(parsed.bookings) ? parsed.bookings : def.bookings,
+          reviews: Array.isArray(parsed.reviews) ? parsed.reviews : def.reviews,
+          articles: Array.isArray(parsed.articles) ? parsed.articles : def.articles,
+        };
+      } catch (e) {
+        return getDefaultState();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        showToast('พื้นที่จัดเก็บเบราว์เซอร์เต็ม กรุณาลบรูปขนาดใหญ่บางส่วนออก', 'error');
+      }
+    }
+
+    function esc(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    /* -----------------------------------------------------------------------
+     * VIEW & TAB SWITCHING
+     * --------------------------------------------------------------------- */
+    function switchView(view) {
+      document.getElementById('frontend-view').classList.toggle('hidden', view !== 'frontend');
+      document.getElementById('admin-view').classList.toggle('hidden', view !== 'admin');
+      if (view === 'admin') renderAdmin();
+      else renderFrontEnd();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function switchAdminTab(tab) {
+      currentAdminTab = tab;
+      const titles = {
+        dashboard: 'ภาพรวมคลินิก',
+        bookings: 'คิวนัดปรึกษา',
+        reviews: 'จัดการรีวิว Before / After',
+        procedures: 'จัดการหัตถการ 5 หมวดหลัก',
+        articles: 'บทความ SEO',
+        settings: 'ตั้งค่าคลินิก & รูปคุณหมอ',
+      };
+      document.getElementById('admin-header-title').textContent = titles[tab] || 'ระบบหลังบ้าน';
+      document.querySelectorAll('.admin-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`panel-${tab}`)?.classList.remove('hidden');
+
+      document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-tab') === tab;
+        btn.className = active
+          ? 'admin-tab-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg font-semibold bg-medteal text-white transition-colors'
+          : 'admin-tab-btn w-full flex items-center justify-between px-3.5 py-2.5 rounded-lg font-medium text-slate-300 hover:bg-white/10 hover:text-white transition-colors';
+      });
+      toggleAdminSidebar(false);
+      renderAdmin();
+    }
+
+    function toggleMobileMenu(force) {
+      const nav = document.getElementById('mobile-nav');
+      const open = typeof force === 'boolean' ? force : nav.classList.contains('hidden');
+      nav.classList.toggle('hidden', !open);
+    }
+
+    function toggleAdminSidebar(open) {
+      document.getElementById('admin-sidebar').classList.toggle('-translate-x-full', !open);
+      document.getElementById('admin-overlay').classList.toggle('hidden', !open);
+    }
+
+    /* -----------------------------------------------------------------------
+     * FRONT-END RENDERING
+     * --------------------------------------------------------------------- */
+    function getProcedureIconSvg(id) {
+      const icons = {
+        1: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-1 5-3 9-4 12a3 3 0 0 0 3 3h2a3 3 0 0 0 3-3c-1-3-3-7-4-12z"/></svg>`,
+        2: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.5"/></svg>`,
+        3: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a7 7 0 0 0-7 7c0 5 3.5 9.5 7 11 3.5-1.5 7-6 7-11a7 7 0 0 0-7-7z"/><path d="M9 13.5c1 1 2 1.5 3 1.5s2-.5 3-1.5"/></svg>`,
+        4: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.5-9-9.5A5.2 5.2 0 0 1 12 7a5.2 5.2 0 0 1 9 4.5c-2 5-9 9.5-9 9.5z"/></svg>`,
+        5: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a7 7 0 0 1 7 7c0 3-2 5-3 7a3 3 0 0 1-5 1"/><path d="M12 7a3 3 0 0 1 3 3c0 1.5-1 2.5-2 3.5"/></svg>`,
+      };
+      return icons[id] || icons[1];
+    }
+
+    function renderFrontEnd() {
+      const s = state.settings;
+      const cleanTel = (s.phone || '0910746430').replace(/[^0-9+]/g, '');
+      const pending = state.bookings.filter(b => b.status === 'รอยืนยัน').length;
+
+      document.getElementById('hero-headline').textContent = s.headline;
+      document.getElementById('hero-subtitle').textContent = s.doctorName;
+      document.getElementById('nav-line-text').textContent = `LINE: ${s.lineId}`;
+      document.getElementById('nav-line-btn').href = s.lineUrl;
+      document.getElementById('nav-pending-badge').textContent = pending;
+
+      document.getElementById('contact-line-id').textContent = s.lineId;
+      document.getElementById('contact-line-link').href = s.lineUrl;
+      document.getElementById('contact-phone-text').textContent = s.phone;
+      document.getElementById('contact-phone-link').href = `tel:${cleanTel}`;
+
+      document.getElementById('bar-line-text').textContent = s.lineId;
+      document.getElementById('bar-line-link').href = s.lineUrl;
+      document.getElementById('bar-phone-text').textContent = s.phone;
+      document.getElementById('bar-phone-link').href = `tel:${cleanTel}`;
+
+      document.getElementById('mob-phone-text').textContent = s.phone;
+      document.getElementById('mob-phone-link').href = `tel:${cleanTel}`;
+      document.getElementById('mob-line-text').textContent = s.lineId;
+      document.getElementById('mob-line-link').href = s.lineUrl;
+
+      // Doctor Portrait Frame
+      const frame = document.getElementById('hero-portrait-frame');
+      if (s.doctorImageUrl && s.doctorImageUrl.trim()) {
+        frame.innerHTML = `<img src="${esc(s.doctorImageUrl)}" alt="นพ.ธฤต ลั่นซ้าย หมอทริด" class="w-full h-full object-cover object-top" onerror="this.onerror=null; this.parentElement.innerHTML=getDefaultPortraitHtml();" />`;
+      } else {
+        frame.innerHTML = getDefaultPortraitHtml();
+      }
+
+      // 5 Numbered Procedure Cards
+      document.getElementById('procedures-5-grid').innerHTML = state.procedures.map(p => {
+        const isTeal = p.accent === 'teal';
+        const barColor = isTeal ? 'border-b-medteal' : 'border-b-navy';
+        const badgeBg = isTeal ? 'bg-medteal-soft text-medteal' : 'bg-navy-soft text-navy';
+        return `
+          <article onclick="openProcedureModal(${p.id})" class="group cursor-pointer bg-white rounded-xl border border-slate-200/90 border-b-4 ${barColor} p-5 shadow-card hover:shadow-hospital hover:-translate-y-1 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="w-8 h-8 rounded-full ${badgeBg} font-bold text-sm flex items-center justify-center">${p.id}</span>
+                <span class="w-10 h-10 rounded-lg bg-slatebg border border-slate-200/80 text-navy group-hover:text-medteal flex items-center justify-center transition-colors">
+                  ${getProcedureIconSvg(p.id)}
+                </span>
+              </div>
+              <h3 class="text-base font-bold text-navy group-hover:text-medteal transition-colors leading-snug">${esc(p.title)}</h3>
+              <p class="text-[11px] font-semibold text-medteal uppercase tracking-wider mt-0.5 mb-2">${esc(p.subtitle)}</p>
+              <p class="text-xs text-slate-600 leading-relaxed">${esc(p.summary)}</p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-navy group-hover:text-medteal transition-colors">
+              อ่านรายละเอียด &rarr;
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Reviews Gallery
+      const cats = ['ทั้งหมด', 'จมูก', 'ตาสองชั้น & กล้ามเนื้อตา', 'คาง & ดึงหน้า', 'หน้าอก', 'ใบหู'];
+      document.getElementById('review-filter-tabs').innerHTML = cats.map(c => `
+        <button type="button" onclick="activeReviewCat='${c}'; renderFrontEnd();" class="shrink-0 px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors ${
+          c === activeReviewCat ? 'bg-navy text-white' : 'bg-white border border-slate-200 text-navy hover:border-medteal'
+        }">${esc(c)}</button>
+      `).join('');
+
+      const visReviews = state.reviews.filter(r => r.visible && (activeReviewCat === 'ทั้งหมด' || r.category === activeReviewCat));
+      document.getElementById('reviews-gallery-grid').innerHTML = visReviews.length
+        ? visReviews.map(r => `
+            <article onclick="openReviewModal('${r.id}')" class="group cursor-pointer bg-white rounded-xl border border-slate-200/90 overflow-hidden shadow-card hover:shadow-hospital transition-all flex flex-col">
+              <div class="aspect-[16/10] bg-slatebg relative overflow-hidden">
+                ${getReviewVisualHtml(r)}
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-navy/85 text-white text-[10px] font-bold tracking-wider">BEFORE / AFTER</span>
+              </div>
+              <div class="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <span class="text-[11px] font-bold text-medteal">${esc(r.category)}</span>
+                  <h3 class="text-base font-bold text-navy group-hover:text-medteal transition-colors mt-1 leading-snug">${esc(r.title)}</h3>
+                  <p class="text-xs text-slate-500 mt-1.5 line-clamp-2">${esc(r.detail)}</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-navy">
+                  <span class="text-slate-400 font-normal">${esc(r.tag)}</span>
+                  <span class="text-medteal">ดูเคส &rarr;</span>
+                </div>
+              </div>
+            </article>
+          `).join('')
+        : `<div class="col-span-full bg-white rounded-xl border border-slate-200 p-10 text-center text-sm text-slate-500">ยังไม่มีรีวิวที่เผยแพร่ในหมวดหมู่นี้</div>`;
+
+      // Articles Grid
+      const pubArticles = state.articles.filter(a => a.published);
+      document.getElementById('articles-grid').innerHTML = pubArticles.map((a, idx) => `
+        <article onclick="openArticleModal('${a.id}')" class="group cursor-pointer bg-white rounded-xl border border-slate-200/90 border-t-4 ${idx % 2 === 0 ? 'border-t-medteal' : 'border-t-navy'} p-5 shadow-card hover:shadow-hospital transition-all flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-md bg-slatebg text-medteal text-[11px] font-bold mb-3">${esc(a.category)}</span>
+            <h3 class="text-base font-bold text-navy group-hover:text-medteal transition-colors leading-snug mb-2">${esc(a.title)}</h3>
+            <p class="text-xs text-slate-600 leading-relaxed line-clamp-3">${esc(a.summary)}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-medteal">อ่านบทความ &rarr;</div>
+        </article>
+      `).join('');
+    }
+
+    function getDefaultPortraitHtml() {
+      return `
+        <div class="w-full h-full flex flex-col items-center justify-between p-6 text-center bg-gradient-to-b from-slatebg via-white to-medteal-soft/40">
+          <div class="w-full flex items-center justify-between text-[10px] font-bold tracking-[0.2em] uppercase text-navy/50">
+            <span>DOCTORTRID</span>
+            <span>PLASTIC SURGERY</span>
+          </div>
+          <div class="my-auto flex flex-col items-center">
+            <div class="w-28 h-28 rounded-full bg-white border-2 border-medteal/25 shadow-hospital flex items-center justify-center text-navy mb-4">
+              <svg class="w-14 h-14" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                <circle cx="32" cy="21" r="10"/><path d="M14 52c2-10 9-16 18-16s16 6 18 16"/><path d="M25 37l7 10 7-10"/>
+              </svg>
+            </div>
+            <p class="text-base font-bold text-navy">นพ.ธฤต ลั่นซ้าย (หมอทริด)</p>
+            <p class="text-xs font-medium text-medteal mt-0.5">Board Certified Plastic Surgeon</p>
+            <p class="text-[11px] text-slate-400 mt-2 max-w-[220px]">เปลี่ยนเป็นรูปถ่ายจริงของคุณหมอได้ทันทีผ่านเมนู “ตั้งค่าคลินิก &amp; รูปคุณหมอ” ในระบบหลังบ้าน</p>
+          </div>
+          <button type="button" onclick="switchView('admin'); switchAdminTab('settings');" class="px-3.5 py-1.5 rounded-lg bg-navy/5 hover:bg-navy hover:text-white text-navy text-[11px] font-semibold transition-colors">
+            อัปโหลดรูปคุณหมอจริง &rarr;
+          </button>
+        </div>
+      `;
+    }
+
+    function getReviewVisualHtml(r) {
+      if (r.imageUrl) {
+        return `<img src="${esc(r.imageUrl)}" alt="${esc(r.title)}" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='https://placehold.co/800x500/EEF2F8/1B2A4A?text=DOCTORTRID+CASE';" />`;
+      }
+      return `
+        <div class="w-full h-full grid grid-cols-2 divide-x divide-white bg-gradient-to-br from-slatebg to-medteal-soft/70">
+          <div class="flex flex-col items-center justify-center p-4 text-center">
+            <span class="text-[10px] font-bold tracking-widest text-slate-400">BEFORE</span>
+            <span class="mt-2 text-xs font-medium text-slate-500">ก่อนผ่าตัด</span>
+          </div>
+          <div class="flex flex-col items-center justify-center p-4 text-center bg-medteal/10">
+            <span class="text-[10px] font-bold tracking-widest text-medteal">AFTER</span>
+            <span class="mt-2 text-xs font-bold text-navy">${esc(r.category)}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    /* Front-End Modals */
+    function openProcedureModal(id) {
+      const p = state.procedures.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById('pm-num').textContent = `PROCEDURE 0${p.id} • ${p.subtitle}`;
+      document.getElementById('pm-title').textContent = p.title;
+      document.getElementById('pm-summary').textContent = p.summary;
+      document.getElementById('pm-tech').textContent = p.tech;
+      document.getElementById('pm-anesthesia').textContent = p.anesthesia;
+      document.getElementById('pm-recovery').textContent = p.recovery;
+      document.getElementById('pm-prep').textContent = p.prep;
+      document.getElementById('pm-book-btn').onclick = () => {
+        closeModal('proc-modal');
+        document.getElementById('bk-notes').value = `สนใจปรึกษาหัตถการ: ${p.title} (${p.subtitle})`;
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      };
+      document.getElementById('proc-modal').classList.remove('hidden');
+    }
+
+    function openReviewModal(id) {
+      const r = state.reviews.find(x => x.id === id);
+      if (!r) return;
+      document.getElementById('rm-cat').textContent = r.category;
+      document.getElementById('rm-title').textContent = r.title;
+      document.getElementById('rm-tag').textContent = r.tag;
+      document.getElementById('rm-detail').textContent = r.detail;
+      document.getElementById('rm-visual').innerHTML = getReviewVisualHtml(r);
+      document.getElementById('rm-consult-btn').onclick = () => {
+        closeModal('rev-modal');
+        document.getElementById('bk-notes').value = `สนใจสอบถามเคสลักษณะเดียวกับรีวิว: ${r.title}`;
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      };
+      document.getElementById('rev-modal').classList.remove('hidden');
+    }
+
+    function openArticleModal(id) {
+      const a = state.articles.find(x => x.id === id);
+      if (!a) return;
+      document.getElementById('am-cat').textContent = a.category;
+      document.getElementById('am-title').textContent = a.title;
+      document.getElementById('am-content').textContent = a.content;
+      document.getElementById('art-modal').classList.remove('hidden');
+    }
+
+    function handleBookingSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('bk-name').value.trim();
+      const contact = document.getElementById('bk-contact').value.trim();
+      const procedure = document.getElementById('bk-procedure').value;
+      const date = document.getElementById('bk-date').value || new Date().toISOString().slice(0, 10);
+      const notes = document.getElementById('bk-notes').value.trim() || 'ลงทะเบียนผ่านหน้าเว็บไซต์';
+
+      state.bookings.unshift({
+        id: 'bk-' + Date.now(),
+        name,
+        contact,
+        procedure,
+        date,
+        notes,
+        status: 'รอยืนยัน',
+      });
+      saveState();
+      renderFrontEnd();
+      document.getElementById('booking-form').reset();
+      showToast(`ส่งคำขอนัดปรึกษาของ ${name} เข้าสู่ระบบหลังบ้านเรียบร้อยแล้ว!`, 'success');
+    }
+
+    /* -----------------------------------------------------------------------
+     * ADMIN BACKEND RENDERING & ACTIONS
+     * --------------------------------------------------------------------- */
+    function statusBadgeClass(st) {
+      if (st === 'ยืนยันแล้ว') return 'bg-emerald-50 text-emerald-700 border-emerald-200';
+      if (st === 'ตรวจแล้ว') return 'bg-slate-100 text-slate-600 border-slate-200';
+      return 'bg-amber-50 text-amber-700 border-amber-200';
+    }
+
+    function cycleBookingStatus(id) {
+      const order = ['รอยืนยัน', 'ยืนยันแล้ว', 'ตรวจแล้ว'];
+      const bk = state.bookings.find(b => b.id === id);
+      if (!bk) return;
+      bk.status = order[(order.indexOf(bk.status) + 1) % order.length];
+      saveState();
+      renderAdmin();
+      showToast(`เปลี่ยนสถานะ ${bk.name} เป็น “${bk.status}”`, 'info');
+    }
+
+    function deleteBooking(id) {
+      state.bookings = state.bookings.filter(b => b.id !== id);
+      saveState();
+      renderAdmin();
+      showToast('ลบคิวนัดปรึกษาแล้ว', 'info');
+    }
+
+    function exportBookingsCSV() {
+      const header = ['ชื่อคนไข้', 'ติดต่อ', 'หัตถการ', 'วันที่สะดวก', 'สถานะ', 'รายละเอียด'];
+      const rows = state.bookings.map(b => [b.name, b.contact, b.procedure, b.date, b.status, b.notes]);
+      const csv = '\uFEFF' + [header, ...rows].map(r => r.map(v => `"${String(v || '').replace(/"/g, '""')}"`).join(',')).join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `doctortrid-bookings-${new Date().toISOString().slice(0, 10)}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('ส่งออกไฟล์ CSV เรียบร้อยแล้ว', 'success');
+    }
+
+    function renderAdmin() {
+      const pending = state.bookings.filter(b => b.status === 'รอยืนยัน').length;
+      const visRev = state.reviews.filter(r => r.visible).length;
+      const pubArt = state.articles.filter(a => a.published).length;
+
+      document.getElementById('sidebar-pending-badge').textContent = pending;
+      document.getElementById('kpi-bookings').textContent = state.bookings.length;
+      document.getElementById('kpi-pending').textContent = `รอยืนยัน ${pending}`;
+      document.getElementById('kpi-leads').textContent = 144 + state.bookings.length;
+      document.getElementById('kpi-reviews').textContent = visRev;
+      document.getElementById('kpi-reviews-sub').textContent = `จาก ${state.reviews.length} เคส`;
+      document.getElementById('kpi-articles').textContent = pubArt;
+
+      // Dashboard Recent Bookings
+      document.getElementById('dash-bookings-tbody').innerHTML = state.bookings.slice(0, 5).map(b => `
+        <tr class="hover:bg-slatebg/50">
+          <td class="py-3 px-4">
+            <div class="font-semibold text-navy">${esc(b.name)}</div>
+            <div class="text-xs text-slate-400">${esc(b.contact)}</div>
+          </td>
+          <td class="py-3 px-4 text-xs text-slate-600">${esc(b.procedure)}</td>
+          <td class="py-3 px-4 text-right">
+            <button type="button" onclick="cycleBookingStatus('${b.id}')" class="px-2.5 py-1 rounded-full border text-xs font-semibold ${statusBadgeClass(b.status)}">
+              ${esc(b.status)}
+            </button>
+          </td>
+        </tr>
+      `).join('');
+
+      // Full Bookings Table
+      const filters = ['ทั้งหมด', 'รอยืนยัน', 'ยืนยันแล้ว', 'ตรวจแล้ว'];
+      document.getElementById('bk-filter-bar').innerHTML = filters.map(f => `
+        <button type="button" onclick="activeBookingFilter='${f}'; renderAdmin();" class="shrink-0 px-3 py-1.5 rounded-lg text-xs font-semibold ${
+          f === activeBookingFilter ? 'bg-navy text-white' : 'bg-slatebg text-slate-600 hover:bg-slate-200'
+        }">${f}</button>
+      `).join('');
+
+      const listBk = state.bookings.filter(b => activeBookingFilter === 'ทั้งหมด' || b.status === activeBookingFilter);
+      document.getElementById('full-bookings-tbody').innerHTML = listBk.map(b => `
+        <tr class="hover:bg-slatebg/50">
+          <td class="py-3.5 px-4">
+            <div class="font-semibold text-navy">${esc(b.name)}</div>
+            <div class="text-xs text-slate-500">${esc(b.contact)}</div>
+          </td>
+          <td class="py-3.5 px-4 text-xs font-medium text-navy">${esc(b.procedure)}</td>
+          <td class="py-3.5 px-4 text-xs text-slate-600 whitespace-nowrap">${esc(b.date)}</td>
+          <td class="py-3.5 px-4 text-xs text-slate-500 max-w-xs">${esc(b.notes)}</td>
+          <td class="py-3.5 px-4">
+            <button type="button" onclick="cycleBookingStatus('${b.id}')" class="px-3 py-1 rounded-full border text-xs font-semibold ${statusBadgeClass(b.status)}">
+              ${esc(b.status)}
+            </button>
+          </td>
+          <td class="py-3.5 px-4 text-right">
+            <button type="button" onclick="openConfirm('ลบคิวนัดนี้?','ลบรายการของ ${esc(b.name)} ออกจากระบบ', () => deleteBooking('${b.id}'))" class="text-xs text-rose-500 hover:underline font-semibold">ลบ</button>
+          </td>
+        </tr>
+      `).join('') || `<tr><td colspan="6" class="py-8 text-center text-xs text-slate-400">ไม่มีรายการคิวในสถานะนี้</td></tr>`;
+
+      // Admin Reviews Grid
+      document.getElementById('admin-reviews-grid').innerHTML = state.reviews.map(r => `
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="aspect-[16/10] bg-slatebg relative">${getReviewVisualHtml(r)}</div>
+            <div class="p-4">
+              <span class="text-[11px] font-bold text-medteal">${esc(r.category)}</span>
+              <h4 class="text-sm font-bold text-navy mt-0.5">${esc(r.title)}</h4>
+            </div>
+          </div>
+          <div class="px-4 py-3 bg-slatebg border-t border-slate-100 flex items-center justify-between">
+            <label class="inline-flex items-center gap-2 cursor-pointer">
+              <input type="checkbox" ${r.visible ? 'checked' : ''} onchange="toggleReviewVis('${r.id}', this.checked)" class="sr-only toggle-checkbox" />
+              <div class="toggle-track w-9 h-5 bg-slate-300 rounded-full relative transition-colors">
+                <div class="toggle-thumb w-3.5 h-3.5 bg-white rounded-full shadow absolute top-[3px] left-0.5 transition-transform"></div>
+              </div>
+              <span class="text-xs font-medium text-navy">แสดงบนเว็บ</span>
+            </label>
+            <button type="button" onclick="openConfirm('ลบรีวิวนี้?','ลบ ${esc(r.title)} ออกจากระบบ', () => deleteReview('${r.id}'))" class="text-xs text-rose-500 font-semibold hover:underline">ลบ</button>
+          </div>
+        </div>
+      `).join('');
+
+      // Admin Procedures CMS
+      document.getElementById('admin-procedures-list').innerHTML = state.procedures.map(p => `
+        <form onsubmit="saveProcedure(event, ${p.id})" class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-medteal uppercase">หมวดที่ ${p.id} • ${esc(p.subtitle)}</span>
+            <button type="submit" class="px-4 py-1.5 rounded-lg bg-medteal hover:bg-medteal-dark text-white text-xs font-semibold">บันทึกหมวดนี้</button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input id="p-title-${p.id}" type="text" value="${esc(p.title)}" class="px-3 py-2 rounded-lg border border-slate-200 text-sm font-semibold text-navy" />
+            <input id="p-summary-${p.id}" type="text" value="${esc(p.summary)}" class="px-3 py-2 rounded-lg border border-slate-200 text-sm text-slate-700" />
+          </div>
+          <textarea id="p-tech-${p.id}" rows="2" class="w-full px-3 py-2 rounded-lg border border-slate-200 text-xs text-slate-600">${esc(p.tech)}</textarea>
+        </form>
+      `).join('');
+
+      // Admin Articles List
+      document.getElementById('admin-articles-list').innerHTML = state.articles.map(a => `
+        <div class="p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-medteal">${esc(a.category)}</span>
+            <h4 class="text-sm font-bold text-navy truncate">${esc(a.title)}</h4>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" onclick="toggleArticlePub('${a.id}')" class="px-3 py-1.5 rounded-lg border border-slate-200 text-xs font-semibold ${a.published ? 'text-emerald-700 bg-emerald-50' : 'text-slate-500'}">
+              ${a.published ? 'เผยแพร่อยู่' : 'ซ่อนอยู่'}
+            </button>
+            <button type="button" onclick="openConfirm('ลบบทความนี้?','ลบ ${esc(a.title)} ออกจากระบบ', () => deleteArticle('${a.id}'))" class="text-xs text-rose-500 font-semibold px-2">ลบ</button>
+          </div>
+        </div>
+      `).join('');
+
+      // Populate Settings Form
+      document.getElementById('set-doc-img').value = state.settings.doctorImageUrl || '';
+      document.getElementById('set-headline').value = state.settings.headline;
+      document.getElementById('set-doctor').value = state.settings.doctorName;
+      document.getElementById('set-phone').value = state.settings.phone;
+      document.getElementById('set-line').value = state.settings.lineId;
+    }
+
+    /* Image Compression Helper */
+    function compressImage(file, cb) {
+      const reader = new FileReader();
+      reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 850;
+          let w = img.width, h = img.height;
+          if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
+          const c = document.createElement('canvas');
+          c.width = w; c.height = h;
+          c.getContext('2d').drawImage(img, 0, 0, w, h);
+          cb(c.toDataURL('image/jpeg', 0.8));
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handleReviewFile(e, mode) {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      compressImage(f, dataUrl => {
+        pendingUpload[mode] = dataUrl;
+        const img = document.getElementById(`${mode}-preview`);
+        img.src = dataUrl;
+        img.classList.remove('hidden');
+        document.getElementById(`${mode}-drop-text`).textContent = 'อัปโหลดรูปเรียบร้อย (คลิกเพื่อเปลี่ยน)';
+      });
+    }
+
+    function handleReviewSave(e, mode) {
+      e.preventDefault();
+      const title = document.getElementById(`${mode}-title`).value.trim();
+      const category = document.getElementById(`${mode}-category`).value;
+      const visible = document.getElementById(`${mode}-visible`).checked;
+      const tag = mode === 'full' ? (document.getElementById('full-tag').value.trim() || category) : 'เคสอัปเดตใหม่';
+      const detail = mode === 'full' ? (document.getElementById('full-detail').value.trim() || 'ดูแลและผ่าตัดโดย นพ.ธฤต ลั่นซ้าย') : 'อัปโหลดจากระบบหลังบ้าน DOCTORTRID ADMIN';
+      const urlVal = mode === 'full' ? document.getElementById('full-url').value.trim() : '';
+
+      state.reviews.unshift({
+        id: 'rev-' + Date.now(),
+        title,
+        category,
+        tag,
+        detail,
+        imageUrl: pendingUpload[mode] || urlVal || '',
+        visible,
+      });
+      saveState();
+      pendingUpload[mode] = '';
+      document.getElementById(`${mode}-rev-form`).reset();
+      document.getElementById(`${mode}-preview`).classList.add('hidden');
+      document.getElementById(`${mode}-drop-text`).textContent = 'ลากและวางรูปภาพที่นี่ หรือคลิกเลือกไฟล์';
+      renderAdmin();
+      showToast('บันทึกรีวิวเรียบร้อยแล้ว!', 'success');
+    }
+
+    function toggleReviewVis(id, val) {
+      const r = state.reviews.find(x => x.id === id);
+      if (r) { r.visible = val; saveState(); renderAdmin(); showToast(val ? 'เปิดแสดงรีวิวบนหน้าเว็บแล้ว' : 'ซ่อนรีวิวแล้ว', 'info'); }
+    }
+
+    function deleteReview(id) {
+      state.reviews = state.reviews.filter(x => x.id !== id);
+      saveState(); renderAdmin(); showToast('ลบรีวิวแล้ว', 'info');
+    }
+
+    function saveProcedure(e, id) {
+      e.preventDefault();
+      const p = state.procedures.find(x => x.id === id);
+      if (!p) return;
+      p.title = document.getElementById(`p-title-${id}`).value.trim() || p.title;
+      p.summary = document.getElementById(`p-summary-${id}`).value.trim() || p.summary;
+      p.tech = document.getElementById(`p-tech-${id}`).value.trim() || p.tech;
+      saveState();
+      showToast(`บันทึกข้อมูลหัตถการ “${p.title}” เรียบร้อยแล้ว`, 'success');
+    }
+
+    function handleArticleAdd(e) {
+      e.preventDefault();
+      state.articles.unshift({
+        id: 'art-' + Date.now(),
+        title: document.getElementById('art-title').value.trim(),
+        category: document.getElementById('art-cat').value,
+        summary: document.getElementById('art-summary').value.trim(),
+        content: document.getElementById('art-content').value.trim(),
+        published: true,
+      });
+      saveState();
+      document.getElementById('art-form').reset();
+      renderAdmin();
+      showToast('เพิ่มบทความ SEO เรียบร้อยแล้ว!', 'success');
+    }
+
+    function toggleArticlePub(id) {
+      const a = state.articles.find(x => x.id === id);
+      if (a) { a.published = !a.published; saveState(); renderAdmin(); }
+    }
+
+    function deleteArticle(id) {
+      state.articles = state.articles.filter(x => x.id !== id);
+      saveState(); renderAdmin(); showToast('ลบบทความแล้ว', 'info');
+    }
+
+    function handleDoctorPhotoFile(e) {
+      const f = e.target.files?.[0];
+      if (!f) return;
+      compressImage(f, dataUrl => {
+        document.getElementById('set-doc-img').value = dataUrl;
+        showToast('เลือกรูปคุณหมอแล้ว กด “บันทึกการตั้งค่า” เพื่อแสดงบนหน้าเว็บ', 'info');
+      });
+    }
+
+    function handleSettingsSave(e) {
+      e.preventDefault();
+      state.settings.doctorImageUrl = document.getElementById('set-doc-img').value.trim();
+      state.settings.headline = document.getElementById('set-headline').value.trim() || 'หมอทริด แพทย์เฉพาะทางศัลยกรรมตกแต่ง';
+      state.settings.doctorName = document.getElementById('set-doctor').value.trim();
+      state.settings.phone = document.getElementById('set-phone').value.trim() || '091-074-6430';
+      state.settings.lineId = document.getElementById('set-line').value.trim() || '@DOCTORTRID';
+      saveState();
+      showToast('บันทึกการตั้งค่าคลินิกเรียบร้อย!', 'success');
+    }
+
+    function resetDemoData() {
+      try { localStorage.removeItem(STORAGE_KEY); } catch {}
+      state = getDefaultState();
+      saveState();
+      renderFrontEnd();
+      renderAdmin();
+      showToast('รีเซ็ตข้อมูลเริ่มต้นเรียบร้อยแล้ว', 'success');
+    }
+
+    /* Modals & Toasts */
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function openConfirm(title, desc, cb) {
+      document.getElementById('cf-title').textContent = title;
+      document.getElementById('cf-desc').textContent = desc;
+      confirmAction = cb;
+      document.getElementById('confirm-modal').classList.remove('hidden');
+    }
+    document.getElementById('cf-ok-btn').addEventListener('click', () => {
+      closeModal('confirm-modal');
+      if (typeof confirmAction === 'function') { confirmAction(); confirmAction = null; }
+    });
+
+    function showToast(msg, type = 'info') {
+      const box = document.getElementById('toast-box');
+      const bg = type === 'success' ? 'bg-medteal' : type === 'error' ? 'bg-rose-600' : 'bg-navy';
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl shadow-lg text-white text-xs font-semibold ${bg} animate-fade-up`;
+      el.textContent = msg;
+      box.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; el.style.transition = 'opacity 0.25s'; setTimeout(() => el.remove(), 260); }, 3000);
+    }
+
+    /* Drag & Drop Setup */
+    ['quick', 'full'].forEach(mode => {
+      const z = document.getElementById(`${mode}-dropzone`);
+      if (!z) return;
+      ['dragenter', 'dragover'].forEach(ev => z.addEventListener(ev, e => { e.preventDefault(); z.classList.add('border-medteal'); }));
+      ['dragleave', 'drop'].forEach(ev => z.addEventListener(ev, e => { e.preventDefault(); z.classList.remove('border-medteal'); }));
+      z.addEventListener('drop', e => {
+        const f = e.dataTransfer?.files?.[0];
+        if (f && f.type.startsWith('image/')) {
+          compressImage(f, dataUrl => {
+            pendingUpload[mode] = dataUrl;
+            const img = document.getElementById(`${mode}-preview`);
+            img.src = dataUrl; img.classList.remove('hidden');
+            document.getElementById(`${mode}-drop-text`).textContent = 'วางรูปเรียบร้อย (คลิกเพื่อเปลี่ยน)';
+          });
+        }
+      });
+    });
+
+    /* Init */
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('footer-year').textContent = new Date().getFullYear();
+      renderFrontEnd();
+      switchAdminTab('dashboard');
+      switchView('frontend');
+    });
+  </script>
+</body>
+</html>
